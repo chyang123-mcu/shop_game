@@ -274,7 +274,7 @@
 <p class="disclaimer">「銘傳會計顧問公司」為營隊情境設定；「小銘茶舖」、人名與金額均為虛構，僅供教學使用；如有雷同純屬巧合。</p>
 </main>
 
-<script src="config.js?v=1"></script>
+<script src="config.js?v=2"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -284,7 +284,7 @@ const sgn=n=>(n>0?'+':'−')+Math.abs(n).toLocaleString('zh-TW');
 
 /* ---------- Backend (shared with 商業偵探) ---------- */
 const GAME='shop';
-const DEFAULT_ENDPOINT='https://script.google.com/macros/s/AKfycbwVkmXTTu4hXQ6TKK6jofFuwAGTeUX3hqePgxJisq_nMIxrXcxS6KSyIxljZ4V1uJUZ/exec'; // 設定檔載入失敗時的備援；config.js 填 'off' 可改回不連線模式
+const DEFAULT_ENDPOINT='https://script.google.com/macros/s/AKfycbyhhMX_4fMzlKV0sjTTO34mrvfe_UtL6uP1Wj4zCxRpAtiVPiY0lKK7Zc1bcy3W_Jil/exec'; // 設定檔載入失敗時的備援；config.js 填 'off' 可改回不連線模式
 const _ep=(window.SHOP_CONFIG&&window.SHOP_CONFIG.endpoint)||DEFAULT_ENDPOINT;const ENDPOINT=_ep==='off'?'':_ep;
 function chk(str){const A='23456789ABCDEFGHJKMNPQRSTUVWXYZ';let h=7;for(const c of str)h=(h*37+c.codePointAt(0))%923521;let o='';for(let i=0;i<4;i++){o=A[h%31]+o;h=Math.floor(h/31)}return o}
 
